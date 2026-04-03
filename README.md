@@ -25,13 +25,19 @@ npm install
 npm run build
 ```
 
+For the interactive prompt during development:
+
+```bash
+npm run dev
+```
+
 ## Usage
 
 ```bash
+npm run dev
 npm run dev -- tables
 npm run dev -- sql "SHOW TABLES"
 npm run dev -- sample distlang_analyticsdb
-npm run dev -- repl
 ```
 
 You can also query with a file:
