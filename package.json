@@ -1,0 +1,20 @@
+{
+  "name": "cloudflare-analytics-debug",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "cad": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "tsx": "^4.20.5",
+    "typescript": "^5.8.2"
+  }
+}
