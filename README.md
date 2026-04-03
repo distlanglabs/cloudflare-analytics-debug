@@ -21,6 +21,9 @@ The token needs this permission:
 ## Install
 
 ```bash
+export CLOUDFLARE_ACCOUNT_ID=your_account_id
+export CLOUDFLARE_API_TOKEN=your_account_analytics_read_token
+
 npm install
 npm run build
 ```
@@ -35,9 +38,16 @@ npm run dev
 
 ```bash
 npm run dev
+```
+
+```bash
 npm run dev -- tables
 npm run dev -- sql "SHOW TABLES"
-npm run dev -- sample distlang_analyticsdb
+npm run dev -- sample your_dataset --limit 2
+```
+
+```bash
+npm run dev -- sql "SELECT * FROM your_dataset LIMIT 10"
 ```
 
 You can also query with a file:
@@ -75,8 +85,11 @@ LIMIT 5
 
 ```sql
 SELECT blob2 AS client_ts, blob3 AS payload_json
-FROM distlang_analyticsdb
+FROM your_dataset
 WHERE index1 = 'usr:example:bucket:app-echo-metrics'
-ORDER BY blob2 ASC, timestamp ASC
 LIMIT 20
 ```
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](./LICENSE).
